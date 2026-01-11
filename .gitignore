@@ -1,0 +1,19 @@
+# Файлы Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Папки сборки
+Debug/
+Release/
+x64/
+
+# Исполняемые файлы
+*.exe
+*.ilk
+*.pdb
+
+# Ваши исходники C++ — их НЕ игнорируем
+# (файлы .cpp и .h добавятся автоматически)
